@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quick Clip Shot</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <main id="app" class="app-shell">
+      <section class="card">
+        <p class="eyebrow">Quick Clip Shot</p>
+        <h1>按 <kbd>Ctrl</kbd> + <kbd>D</kbd> 开始截屏</h1>
+        <p class="description">拖拽选择区域后按 <kbd>Enter</kbd>，截图会直接写入 Windows 剪切板。</p>
+        <button id="start-capture" type="button">立即截屏</button>
+        <p id="status" role="status">应用已就绪，可最小化后用全局快捷键唤起。</p>
+      </section>
+    </main>
+    <div id="capture-overlay" class="capture-overlay hidden" aria-hidden="true">
+      <div class="overlay-tip">拖拽选择区域 · Enter 确认 · Esc 取消</div>
+      <div id="selection" class="selection hidden">
+        <span id="selection-size" class="selection-size"></span>
+      </div>
+      <div class="overlay-actions">
+        <button id="confirm-capture" type="button" disabled>确定</button>
+        <button id="cancel-capture" type="button">取消</button>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+# dependencies
+node_modules/
+
+# build outputs
+dist/
+src-tauri/target/
+
+# local/editor files
+.DS_Store
+.vscode/
+.idea/
+*.log

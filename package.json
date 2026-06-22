@@ -1,0 +1,15 @@
+{
+  "name": "quick-clip-shot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:frontend": "node scripts/build-frontend.mjs",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "check": "tauri build --debug"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.11.0"
+  }
+}

@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Allows the app UI to invoke screenshot commands and manage its window.","local":true,"windows":["main"],"permissions":["core:default","core:window:allow-show","core:window:allow-hide","core:window:allow-set-focus","core:window:allow-set-position","core:window:allow-set-size","core:window:allow-set-always-on-top"]}}
